@@ -1,0 +1,7 @@
+Tento nástroj zosúladí rozdiely medzi meta súbormi, stránkami a databázou.
+Porovnáva snippety nájdené v súboroch stránok so snippetmi zaznamenanými v ich meta súboroch a potom aktualizuje meta súbory podľa obsahu stránok. 
+Aktualizuje aj databázu, ktorá obsahuje dva zoznamy:
+    - stránky, ktoré obsahujú snippety, a ktoré snippety
+    - snippety a stránky, v ktorých sú vložené
+    
+
